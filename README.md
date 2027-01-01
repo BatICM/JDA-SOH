@@ -30,7 +30,9 @@ python plot_results.py MIT_main
 
 ## 数据
 
-- MIT 数据 `data/batch123_merged.pkl`，可直接运行两项 MIT 实验可通过该链接下载https://data.matr.io/1/，若需要预处理数据请联系
+- MIT 数据 `data/batch123_merged.pkl`，可直接运行两项 MIT 实验可通过该链接下载https://data.matr.io/1/
+
+  若需要预处理数据请联系
   
-- 自采数据 `data/self_data_merged.pkl`（约 863 MB），涵盖 `self_c0` 至 `self_c8` 共 9 块电池，可直接运行自采数据三组九折交叉验证。
+- 自采数据 `data/self_data_merged.pkl`（约 863 MB），涵盖 `self_c0` 至 `self_c8` 共 9 块电池，可直接运行自采数据三组九折交叉验证。https://doi.org/10.5281/zenodo.25828994
 
